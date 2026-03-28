@@ -121,7 +121,7 @@ function initDoctor3D() {
     }
 
     // Load based on theme
-    loadDoctorThemeModel(theme);
+    //loadDoctorThemeModel(theme);
 
     // Event Listeners
     window.addEventListener('resize', onDoctorWindowResize);
